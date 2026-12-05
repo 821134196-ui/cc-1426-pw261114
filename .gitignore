@@ -32,3 +32,8 @@ test-results/
 *.sqlite3-shm
 *.sqlite3-journal
 !*.traineddata.gz
+
+# 配置核对实验产物
+/run/
+report.json
+config-audit-*/
